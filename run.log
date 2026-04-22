@@ -1,0 +1,17 @@
+2026-04-22 14:21:03,085 INFO Job start
+2026-04-22 14:21:03,086 INFO Config loaded and validated: seed=42 window=5 version=v1
+2026-04-22 14:21:03,112 ERROR Job failed: Missing required column: close
+Traceback (most recent call last):
+  File "C:\programming\primetrade_ML\run.py", line 267, in main
+    dataset = load_dataset(input_path)
+  File "C:\programming\primetrade_ML\run.py", line 166, in load_dataset
+    raise JobError("Missing required column: close")
+JobError: Missing required column: close
+2026-04-22 14:21:03,113 INFO Job end: status=error
+2026-04-22 14:22:16,419 INFO Job start
+2026-04-22 14:22:16,419 INFO Config loaded and validated: seed=42 window=5 version=v1
+2026-04-22 14:22:16,514 INFO Rows loaded: 10000
+2026-04-22 14:22:16,514 INFO Processing rolling mean
+2026-04-22 14:22:16,515 INFO Generating binary signal
+2026-04-22 14:22:16,544 INFO Metrics summary: {"latency_ms": 126, "metric": "signal_rate", "rows_processed": 10000, "seed": 42, "status": "success", "value": 0.4989, "version": "v1"}
+2026-04-22 14:22:16,544 INFO Job end: status=success
